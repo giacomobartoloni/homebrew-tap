@@ -3,9 +3,9 @@
 cask "mathboard" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.14.0"
-  sha256 arm:   "83329ab8caa9a94f4830f4d4e729500adc03c78242959ddf0716d9d1048f3743",
-         intel: "3b55c843925084ff5157ab82451025d846c643884daabcd04ab1bc926cd15c4d"
+  version "1.15.0"
+  sha256 arm:   "b3c68d545cd733be90fb564cc4f95857e30db05553a69ff10ab816c31c51e9f1",
+         intel: "4e22fd4473d70a11337546544d95f6b5a69cb467c18fb517fea64407a2833053"
 
   url "https://github.com/giacomobartoloni/mathboard/releases/download/v#{version}/MathBoard_#{version}_#{arch}.dmg"
   name "MathBoard"
