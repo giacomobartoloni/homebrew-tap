@@ -9,25 +9,25 @@ class Awl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/giacomobartoloni/awl/releases/download/v0.5.1/awl_0.5.1_darwin_arm64.tar.gz"
-      sha256 "b0480dbd05c67658dbb8832a98e4872f65171a9acfea48e8ba9612c9fe76edec"
+      url "https://github.com/giacomobartoloni/awl/releases/download/v0.6.0/awl_0.6.0_darwin_arm64.tar.gz"
+      sha256 "6df321fb8d3f910e18d4071cb32a3a20d063e174b2ee1c7ae7466b6c9d45b444"
     end
 
     on_intel do
-      url "https://github.com/giacomobartoloni/awl/releases/download/v0.5.1/awl_0.5.1_darwin_amd64.tar.gz"
-      sha256 "e68d3f405af94b81a3699ee264611794ce0191178aab2cbbb1a97a4a54083428"
+      url "https://github.com/giacomobartoloni/awl/releases/download/v0.6.0/awl_0.6.0_darwin_amd64.tar.gz"
+      sha256 "227e58edef5d71c07d62f29ebf8ac2ec7c48034a405e2cb0cd9ea6eac8b4e728"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/giacomobartoloni/awl/releases/download/v0.5.1/awl_0.5.1_linux_arm64.tar.gz"
-      sha256 "7196c8edd9546cb7c7b0079844e6e66174cb3f88f9bb45d019b6b18ff719d630"
+      url "https://github.com/giacomobartoloni/awl/releases/download/v0.6.0/awl_0.6.0_linux_arm64.tar.gz"
+      sha256 "5927a837d02b560f9fa9b6bcd6c1ff5e76954b72958d3155462d722a42ae7def"
     end
 
     on_intel do
-      url "https://github.com/giacomobartoloni/awl/releases/download/v0.5.1/awl_0.5.1_linux_amd64.tar.gz"
-      sha256 "4d2688d0a00829cf88e6d8f4642ff162edd2cb7fad1c5d18462746f6891500c2"
+      url "https://github.com/giacomobartoloni/awl/releases/download/v0.6.0/awl_0.6.0_linux_amd64.tar.gz"
+      sha256 "93af24e571ec11f9a602b527d4a72344a20689294dc5b3837941d5bf8c6556ec"
     end
   end
 
